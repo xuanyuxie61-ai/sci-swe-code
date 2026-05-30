@@ -1,0 +1,41 @@
+# Generated evaluation outputs
+eval_results/
+**/eval_results/
+
+# Logs and temporary outputs
+logs/
+**/logs/
+build-logs/
+**/build-logs/
+tmp/
+**/tmp/
+*.log
+
+# Local secrets and environment files
+.env
+.env.*
+keys.cfg
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging and virtual environments
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
